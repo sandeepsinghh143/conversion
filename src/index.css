@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter Tight", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: #f8f8f7;
+    color: #05060a;
+    font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+
+  button,
+  input,
+  a {
+    font: inherit;
+  }
+}
+
+.grid-paper {
+  background-color: #fbfbfa;
+  background-image:
+    linear-gradient(rgba(5, 6, 10, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(5, 6, 10, 0.045) 1px, transparent 1px);
+  background-size: 112px 112px;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eeeeef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9c9ce;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a9aab0;
+}
