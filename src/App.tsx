@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef } from "react";
 import { useNavigate, useParams, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
+import { Analytics } from "@vercel/analytics/react";
 import type { RootState, AppDispatch } from "./store";
 import {
   setSelectedTool,
@@ -247,6 +248,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#f8f8f7] text-[#05060a]">
+      <Analytics />
       <Header navItems={navItems} currentPath={location.pathname} onNavigate={(path) => navigate(path)} />
 
       {/* Home Screen */}
