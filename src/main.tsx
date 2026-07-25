@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { Provider } from "react-redux";
 import { HashRouter, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { store } from "./store";
 import "./index.css";
 import App from "./App";
@@ -19,5 +20,6 @@ createRoot(document.getElementById("root")!).render(
         </Routes>
       </HashRouter>
     </Provider>
+    <SpeedInsights />
   </StrictMode>,
 );
